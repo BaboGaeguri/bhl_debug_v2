@@ -10,3 +10,6 @@
 [submodule "docs/debug_idea_from_discord/humanoid_studio"]
 	path = docs/debug_idea_from_discord/humanoid_studio
 	url = https://github.com/topolski852/humanoid-studio.git
+[submodule "docs/debug_idea_from_discord/humanoid_studio_wiki"]
+	path = docs/debug_idea_from_discord/humanoid_studio_wiki
+	url = https://github.com/topolski852/humanoid-studio.wiki.git

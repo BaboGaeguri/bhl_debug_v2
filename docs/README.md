@@ -29,7 +29,8 @@ docs/
 │   └── _assets/                         62 inline images (PNG/JPG)
 │
 ├── debug_idea_from_discord/             conceptual folder for ideas/repos surfaced from Discord; each idea is a subfolder
-│   └── humanoid_studio/                 [submodule, topolski852/humanoid-studio, tracks latest] flashing/commissioning/calibration app
+│   ├── humanoid_studio/                 [submodule, topolski852/humanoid-studio, tracks latest] flashing/commissioning/calibration app
+│   └── humanoid_studio_wiki/            [submodule, topolski852/humanoid-studio.wiki, tracks latest] GitHub wiki source (Installation, Hardware Setup, Flash Wizard, CAN Monitor, etc.)
 │
 └── paper/
     └── demonstrating-berkeley-humanoid-lite.pdf    arXiv:2504.17249, downloaded for offline use
@@ -57,6 +58,7 @@ docs/
 | `Recoil-Motor-Controller-BESC` | `3571ab6` |
 | `hardware_manuals/canable` | `b5c7a39` |
 | `debug_idea_from_discord/humanoid_studio` | tracks latest upstream (re-sync periodically) |
+| `debug_idea_from_discord/humanoid_studio_wiki` | tracks latest upstream (re-sync periodically) |
 
 `Berkeley-Humanoid-Lite`'s own nested submodules (`source/berkeley_humanoid_lite_assets`, `source/berkeley_humanoid_lite_lowlevel`) are registered but not checked out by default — run `git submodule update --init` inside `Berkeley-Humanoid-Lite/` if you need them.
 
