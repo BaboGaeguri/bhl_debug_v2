@@ -29,3 +29,6 @@ Thumbs.db
 # Large local installers under docs/stm32cubeide (out-of-band, never commit)
 docs/stm32cubeide/*.sh
 docs/stm32cubeide/*.zip
+
+# Local-only Korean translations of unlicensed upstream docs (humanoid_studio has no LICENSE) — keep off GitHub
+docs/debug_idea_from_discord/translate/
